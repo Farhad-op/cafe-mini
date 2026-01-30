@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Espresso",
+    "price": 150,
+    "category": "Hot Coffee",
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=500",
+    "ingredients": ["Espresso beans", "Hot water"]
+  },
+  {
+    "id": 2,
+    "name": "Iced Caramel Macchiato",
+    "price": 199,
+    "category": "Cold Coffee",
+    "image": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=500",
+    "ingredients": ["Espresso", "Milk", "Vanilla Syrup", "Caramel Drizzle", "Ice"]
+  },
+  {
+    "id": 3,
+    "name": "Avocado Toast",
+    "price": 220,
+    "category": "Bakery",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.voGaI0P11d5UWgBXxpxiuQHaFy?pid=Api&P=0&h=180?w=500",
+    "ingredients": ["Sourdough Bread", "Avocado", "Chili Flakes", "Lemon"]
+  },
+  {
+    "id": 4,
+    "name": "Matcha Latte",
+    "price": 225,
+    "category": "Hot Coffee",
+    "image": "https://cdn.loveandlemons.com/wp-content/uploads/2023/06/iced-matcha-latte.jpg?w=500",
+    "ingredients": ["Matcha Powder", "Steamed Milk", "Honey"]
+  },
+  {
+    "id": 5,
+    "name": "Blueberry Muffin",
+    "price": 175,
+    "category": "Bakery",
+    "image": "https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=500",
+    "ingredients": ["Flour", "Blueberries", "Sugar", "Butter"]
+  }
+]
